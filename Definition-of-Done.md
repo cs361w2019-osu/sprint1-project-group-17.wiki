@@ -1,1 +1,1 @@
-Decide on your definition of done.
+A user story is done when all tests are passing, code has been peer reviewed, all series of features for user story has been implemented and acceptance test is complete.
