@@ -37,10 +37,3 @@ User Story #4:
 * Update coordinates has been hit
 * Check and update the status of each ship
 * Check and update whether one of the player dunk all ships
-
-
-User Story #4:
-
-**Story:** As a player, I should assume the game is keeping track .
-
-**Guidelines / Acceptance Tests:**
