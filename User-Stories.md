@@ -28,14 +28,13 @@ User Story #3:
 * Ships are randomly placed on board.
 * Bot randomly selects places to attack
 * 
-
 User Story #4:
-As a creator, I want to keep track on the board status so that I know is the game end or not.
-Guidelines / Acceptance Tests:
-Store coordinates has ships
-Update coordinates has been hit
-Check and update the status of each ship
-Check and update whether one of the player dunk all ships
+**Story** As a creator, I want to keep track on the board status so that I know is the game end or not.
+** Guidelines / Acceptance Tests:**
+* Store coordinates has ships
+* Update coordinates has been hit
+* Check and update the status of each ship
+* Check and update whether one of the player dunk all ships
 
 
 User Story #4:
