@@ -29,7 +29,9 @@ User Story #3:
 * Bot randomly selects places to attack
 * 
 User Story #4:
+
 **Story** As a creator, I want to keep track on the board status so that I know is the game end or not.
+
 ** Guidelines / Acceptance Tests:**
 * Store coordinates has ships
 * Update coordinates has been hit
