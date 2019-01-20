@@ -28,6 +28,7 @@ User Story #3:
 * Ships are randomly placed on board.
 * Bot randomly selects places to attack
 * Bot will not attack the same place twice
+* Players do not guess at the same time
 
 User Story #4:
 
@@ -37,4 +38,4 @@ User Story #4:
 * Store coordinates have ships
 * Update coordinates has been hit
 * Check and update the status of each ship
-* Check and update whether one of the players dunk all ships
+* Check and update whether one of the players sunk all ships
