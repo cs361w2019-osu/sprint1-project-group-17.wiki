@@ -12,13 +12,13 @@ User Story #1:
 
 User Story #2:
 
-**Story:** As a player, I should receive game feedback every turn so that I know if I have hit, miss or sunk my opponents ship.
+**Story:** As a player, I should receive game feedback every turn so that I know if I have hit, miss or sunk my opponent's ship.
 
 **Guidelines / Acceptance Tests:**
-* Game should say if player has guessed an acceptable coordinate.
-* Should receive feedback on whether guess was a hit or miss and place appropriate color peg in that location.
+* Game should say if the player has guessed an acceptable coordinate.
+* Should receive feedback on whether guess was a hit or miss and place an appropriate color peg in that location.
 * Announce if have sunk a ship, "hit and sunk".
-* If all 3 ships sunk then should end game and announce the winner.
+* If all 3 ships sunk then should end the game and announce the winner.
 
 User Story #3:
 
@@ -27,13 +27,14 @@ User Story #3:
 **Guidelines / Acceptance Tests:**
 * Ships are randomly placed on board.
 * Bot randomly selects places to attack
-* 
+* Bot will not attack the same place twice
+
 User Story #4:
 
-**Story** As a creator, I want to keep track on the board status so that I know is the game end or not.
+**Story** As a creator, I want to keep track of the board status so that I know is the game end or not.
 
 **Guidelines / Acceptance Tests:**
-* Store coordinates has ships
+* Store coordinates have ships
 * Update coordinates has been hit
 * Check and update the status of each ship
-* Check and update whether one of the player dunk all ships
+* Check and update whether one of the players dunk all ships
