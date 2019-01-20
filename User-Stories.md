@@ -32,10 +32,9 @@ User Story #3:
 
 User Story #4:
 
-**Story** As a creator, I want to keep track of the board status so that I know is the game end or not.
+**Story** As a creator, I want to keep track of the board status so that I know if the game end or not.
 
 **Guidelines / Acceptance Tests:**
-* Store coordinates have ships
-* Update coordinates has been hit
+* Store coordinates that have ships
+* Update coordinates that have been hit
 * Check and update the status of each ship
-* Check and update whether one of the players sunk all ships
