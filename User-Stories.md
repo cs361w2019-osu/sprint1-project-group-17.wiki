@@ -19,3 +19,10 @@ User Story #2:
 * Should receive feedback on whether guess was a hit or miss and place appropriate color peg in that location.
 * Announce if have sunk a ship, "hit and sunk".
 * If all 3 ships sunk then should end game and announce the winner.
+
+User Story #3:
+
+**Story:** As a player, I should assume the game has set up my opponent so that I have not seen the location of its ships.
+
+**Guidelines / Acceptance Tests:**
+* 
