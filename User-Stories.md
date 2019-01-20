@@ -25,4 +25,12 @@ User Story #3:
 **Story:** As a player, I should assume the game has set up my opponent so that I have not seen the location of its ships.
 
 **Guidelines / Acceptance Tests:**
+* Ships are randomly placed on board.
+* Bot randomly selects places to attack
 * 
+
+User Story #4:
+
+**Story:** As a player, I should assume the game is keeping track .
+
+**Guidelines / Acceptance Tests:**
