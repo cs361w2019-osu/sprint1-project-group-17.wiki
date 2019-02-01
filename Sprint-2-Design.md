@@ -1,2 +1,2 @@
-Target Platform: IPad
-Input Method: Touch
+* Target Platform: IPad
+* Input Method: Touch
