@@ -1,3 +1,6 @@
-* Target Platform: IPad
-* Input Method: Touch
-* Targeting users: 
+### * Target Platform: 
+IPad
+###* Input Method: 
+Touch
+###* Targeting users: 
+###* Drafts of design:
