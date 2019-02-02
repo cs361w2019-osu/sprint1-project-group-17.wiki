@@ -17,9 +17,18 @@
 
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/E142C895D42B3A90208EC5585A71D515.png)
 
+#Design 7: Martin Nguyen
+
 ![Martin Nguyen Design 7](https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-17/master/images/martin_design1.png)
+
+#Design 8: Martin Nguyen
+
 ![Martin Nguyen Design 8](https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-17/master/images/martin_design2.png)
+
+#Design 9: Martin Nguyen
+
 ![Martin Nguyen Design 9](https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-17/master/images/martin_design3.png)
+
 #Design 10: Jianlong Huang
 
 ![Jianlong Huang Design 10](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/821549065039_.pic.jpg)
