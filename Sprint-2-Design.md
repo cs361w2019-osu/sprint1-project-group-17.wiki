@@ -8,6 +8,7 @@ Touch
 1. Desgin 1: Carlos Lopez
 2. Design 4: Junze Zhang
 4. Design 6: Junze Zhang
+
 We chose these designs because they implement different features we would like on the final design. They include two battlefields, log, surrender button, ships and attack button. 
 
 ### Single Paper Prototype: 
