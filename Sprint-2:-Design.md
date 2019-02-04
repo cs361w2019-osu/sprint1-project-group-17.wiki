@@ -1,8 +1,9 @@
 # Target Platform: 
-* IPad
+* IPad (Portrait)
 # Input Method: 
 * Touch
 # Targeting users: 
+* We chose iPads as our target platform because seeing as we are building a game there are a lot of children and adults who play games on their tablets. In addition, our target users are gender neutral and range from age 7 and up. These are IOS users who own iPads and our interface is easily learn able for all age groups.
 
 # Team Designs
 * [Designs](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Sprint-2:-Design-Team-Images)
