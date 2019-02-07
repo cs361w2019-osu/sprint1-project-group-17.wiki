@@ -1,5 +1,5 @@
 # Usability of Prototype: Analyze of prototype according to Nielsen's 5 quality components of usability
-### **What** — Definition of Usability
+### **What** Definition of Usability
 
 ### **Why** Usability Is Important
 
