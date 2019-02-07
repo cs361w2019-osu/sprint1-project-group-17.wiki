@@ -1,5 +1,5 @@
-##Learnability:
-##Efficiency:
-##Memorability
-##Errors:
-##Satisfaction:
+## Learnability:
+## Efficiency:
+## Memorability
+## Errors:
+## Satisfaction:
