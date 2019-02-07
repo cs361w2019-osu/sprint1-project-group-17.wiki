@@ -20,13 +20,3 @@ We chose these designs because they implement different features we would like o
 * Regular: ![Regular design](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/KIC%20Image%200001.png?raw=true)
 * Error: ![Error Design](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/KIC%20Image%200002.png?raw=true)
 
-# Usability of Prototype: Analyze of prototype according to Nielsen's 5 quality components of usability
-### **What** — Definition of Usability
-
-### **Why** Usability Is Important
-
-### **How** to Improve Usability
-
-### **When** to Work on Usability
-
-### **Where** to test
