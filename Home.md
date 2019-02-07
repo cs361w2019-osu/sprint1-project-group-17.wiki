@@ -4,4 +4,4 @@
 
 # Sprint 2
 * [Design](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Sprint-2:-Design)
-* [Design](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Sprint-2:-Design)
+* [Usability of Prototype](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Usability of Prototype)
