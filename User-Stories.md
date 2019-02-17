@@ -41,8 +41,7 @@ User Story #4:
 
 User Story #5:
 
-**Story** As a player, I want a new way to sink the enemy's ships so that 
-
+**Story** As a creator, I want a new way to sink the ships so that my game can attract more players.
 **Guidelines / Acceptance Tests:**
 * All ships have the "captain's quarters"
 * First hit on the "captain's quarters" count as "miss"
@@ -50,7 +49,7 @@ User Story #5:
 
 User Story #6:
 
-**Story** As a player, I want a way to reveal a portion of the map so that I can guess where the enemy's ships at.
+**Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships at.
 
 **Guidelines / Acceptance Tests:**
 * After the player successfully sinking the first enemy ship, unlock the special weapon "sonar pulse"
