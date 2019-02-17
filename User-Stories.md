@@ -50,7 +50,7 @@ User Story #5:
 
 User Story #6:
 
-**Story** As a player, I want a way to reveal a portion of the map so that 
+**Story** As a player, I want a way to reveal a portion of the map so that I can guess where the enemy's ships at.
 
 **Guidelines / Acceptance Tests:**
 * After the player successfully sinking the first enemy ship, unlock the special weapon "sonar pulse"
