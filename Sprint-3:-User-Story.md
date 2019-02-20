@@ -3,7 +3,7 @@ Format:
 * Conversation: (Details that clarify the user story)
 * Confirmation: (Tests to show when the User Story is completed)
 
-User Story #1:
+# Card #1:
 
 **Story** As a player,
 
@@ -12,7 +12,11 @@ User Story #1:
 * First hit on the "captain's quarters" count as "miss"
 * Second hit on the "captain's quarters" sink the ship
 
-User Story #2:
+**Conversation:**
+
+**Confirmation:**
+
+# Card 2:
 
 **Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships at.
 
@@ -21,3 +25,7 @@ User Story #2:
 * "Sonar pulse" can be used twice
 * "Sonar pulse" reveal 13 squares of the map
 * "Sonar pulse" does not reveal the captain's quarters
+
+**Conversation:**
+
+**Confirmation:**
