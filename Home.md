@@ -7,4 +7,4 @@
 * [Usability of Prototype](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Usability-of-Prototype)
 
 # Sprint 3
-* [User Stories](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/User-Stories)
+* [User Stories](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Sprint-3:-User-Story)
