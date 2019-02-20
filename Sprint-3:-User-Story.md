@@ -5,12 +5,13 @@ Format:
 
 # Card #1:
 
-**Story** As a player,
+**Story** As a player, I want my ships to contain one captains quarter so that ships are able to be sunk faster.
 
 **Guidelines / Acceptance Tests:**
 * All ships have the "captain's quarters"
-* First hit on the "captain's quarters" count as "miss"
-* Second hit on the "captain's quarters" sink the ship
+* First hit on minesweepers ship sinks the ship immediately
+* First hit on destroyer or battleship "captain's quarters" count as "miss"
+* Second hit on destroyer or battleship "captain's quarters" sink the ship
 
 **Conversation:**
 
