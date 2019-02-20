@@ -19,7 +19,7 @@ Format:
 
 # Card #2:
 
-**Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships at.
+**Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships are.
 
 **Guidelines / Acceptance Tests:**
 * After the player successfully sinking the first enemy ship, unlock the special weapon "sonar pulse"
@@ -27,9 +27,9 @@ Format:
 * "Sonar pulse" reveal 13 squares of the map
 * "Sonar pulse" does not reveal the captain's quarters
 
-**Conversation:**
+**Conversation:** After the first ship has been sunk the player will receive an option to drop two sonars in different locations revealing 13 squares each time. These sonars will only reveal if there is a ship in a location.
 
-**Confirmation:**
+**Confirmation:** After sinking one ship the user is given the option to drop sonars. When a sonar is dropped, 13 squares around the sonar are revealed. Each location revealed did not reveal captains quarters.
 
 
 # Card #3:
