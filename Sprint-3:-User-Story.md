@@ -47,3 +47,4 @@ Format:
 * The counter for how many sonar pulses are left should be located next to the sonar pulse button
 
 **Confirmation:**
+* When playing the game, these UI elements should exist and function as described in the guidelines above
