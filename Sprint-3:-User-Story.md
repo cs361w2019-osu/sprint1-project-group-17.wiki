@@ -17,7 +17,7 @@ Format:
 
 **Confirmation:**
 
-# Card 2:
+# Card #2:
 
 **Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships at.
 
@@ -32,12 +32,14 @@ Format:
 **Confirmation:**
 
 
-# Card 3:
+# Card #3:
 
 **Story** As a Player, I want to know how many sonar pulses I have left, so that I can make more informed decisions when playing.
 
-
 **Guidelines / Acceptance Tests:**
+* The UI should notify the player when sonar pulses become available after sinking the first ship
+* The UI should visibly show how many sonar pulses the player has left
+* The UI should indicate when a user is trying to use sonar pulses when then have none left
 
 **Conversation:**
 
