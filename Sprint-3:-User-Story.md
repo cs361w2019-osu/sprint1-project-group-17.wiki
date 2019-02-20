@@ -30,3 +30,15 @@ Format:
 **Conversation:**
 
 **Confirmation:**
+
+
+# Card 3:
+
+**Story** As a Player, I want to know how many sonar pulses I have left, so that I can make more informed decisions when playing.
+
+
+**Guidelines / Acceptance Tests:**
+
+**Conversation:**
+
+**Confirmation:**
