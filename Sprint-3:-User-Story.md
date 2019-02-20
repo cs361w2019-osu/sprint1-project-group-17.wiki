@@ -42,5 +42,8 @@ Format:
 * The UI should indicate when a user is trying to use sonar pulses when then have none left
 
 **Conversation:**
+* The new UI elements should fit in with the current aesthetic
+* The notifications should try to not to obstruct the player playing the game 
+* The counter for how many sonar pulses are left should be located next to the sonar pulse button
 
 **Confirmation:**
