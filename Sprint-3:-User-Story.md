@@ -2,3 +2,22 @@ Format:
 * Card: (“As a [user], I want [function], so that [value]”)
 * Conversation: (Details that clarify the user story)
 * Confirmation: (Tests to show when the User Story is completed)
+
+User Story #1:
+
+**Story** As a player,
+
+**Guidelines / Acceptance Tests:**
+* All ships have the "captain's quarters"
+* First hit on the "captain's quarters" count as "miss"
+* Second hit on the "captain's quarters" sink the ship
+
+User Story #2:
+
+**Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships at.
+
+**Guidelines / Acceptance Tests:**
+* After the player successfully sinking the first enemy ship, unlock the special weapon "sonar pulse"
+* "Sonar pulse" can be used twice
+* "Sonar pulse" reveal 13 squares of the map
+* "Sonar pulse" does not reveal the captain's quarters
