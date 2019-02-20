@@ -48,3 +48,4 @@ Format:
 
 **Confirmation:**
 * When playing the game, these UI elements should exist and function as described in the guidelines above
+* No discrepancies should appear between the board state shown to the player and the internal board state
