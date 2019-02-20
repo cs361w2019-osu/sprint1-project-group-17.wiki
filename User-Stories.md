@@ -42,6 +42,7 @@ User Story #4:
 User Story #5:
 
 **Story** As a player,
+
 **Guidelines / Acceptance Tests:**
 * All ships have the "captain's quarters"
 * First hit on the "captain's quarters" count as "miss"
