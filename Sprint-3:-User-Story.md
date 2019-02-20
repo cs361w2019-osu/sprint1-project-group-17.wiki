@@ -13,9 +13,9 @@ Format:
 * First hit on destroyer or battleship "captain's quarters" count as "miss"
 * Second hit on destroyer or battleship "captain's quarters" sink the ship
 
-**Conversation:**
+**Conversation:** Users receive a new feature called "Captains Quarter". If hit this location on a minesweeper then the ship is immediately sunk. Captains Quarters on destroyers and battleships are armored and require two hits in order to be sunk. 
 
-**Confirmation:**
+**Confirmation:** When playing the game minesweepers captains quarter is hit and immediately sinks that ship. When destroyers captains quarter is hit once, then it is counted as a miss. When is hit again in the captains quarter then the destroyer is sunk. Same thing happens to battleship when tested in game.
 
 # Card #2:
 
