@@ -38,22 +38,3 @@ User Story #4:
 * Store coordinates that have ships
 * Update coordinates that have been hit
 * Check and update the status of each ship
-
-User Story #5:
-
-**Story** As a player,
-
-**Guidelines / Acceptance Tests:**
-* All ships have the "captain's quarters"
-* First hit on the "captain's quarters" count as "miss"
-* Second hit on the "captain's quarters" sink the ship
-
-User Story #6:
-
-**Story** As a player, I want a special weapon to reveal a portion of the map so that I can guess where the enemy's ships at.
-
-**Guidelines / Acceptance Tests:**
-* After the player successfully sinking the first enemy ship, unlock the special weapon "sonar pulse"
-* "Sonar pulse" can be used twice
-* "Sonar pulse" reveal 13 squares of the map
-* "Sonar pulse" does not reveal the captain's quarters
