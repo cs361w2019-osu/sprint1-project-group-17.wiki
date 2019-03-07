@@ -1,7 +1,7 @@
-## Class Diagram (Before): ### UML Class diagram detailing the structure of your Battleship game at the end of Sprint 3. This should include any changes made in the implementation of the Feature Backlog described above.
+## Class Diagram (Before) ##: UML Class diagram detailing the structure of your Battleship game at the end of Sprint 3. This should include any changes made in the implementation of the Feature Backlog described above.
 
-## Class Diagram (After): ### UML Class diagram detailing the structure of your Battleship game at the end of Sprint 4.
+## Class Diagram (After) ##: UML Class diagram detailing the structure of your Battleship game at the end of Sprint 4.
 
-## State Diagram (After):###  UML State diagram detailing each state that could possibly be reached in your Battleship game at the end of Sprint 4.
+## State Diagram (After) ##: UML State diagram detailing each state that could possibly be reached in your Battleship game at the end of Sprint 4.
 
-## Sequence Diagram (After): ### UML Sequence diagram illustrating the typical case in which a player interacts with your Battleship game at the end of Sprint 4.
+## Sequence Diagram (After) ##: UML Sequence diagram illustrating the typical case in which a player interacts with your Battleship game at the end of Sprint 4.
