@@ -5,7 +5,7 @@ Format:
 
 # Story #1:
 
-**Card** As a user, I want to play with a submarine, to add more variety to the game.
+**Card**: As a user, I want to play with a submarine, to add more variety to the game.
 
 **Conversation:** This submarine brings a new set of features to the game including filling up five blocks on the board.
 
@@ -13,7 +13,7 @@ Format:
 
 # Story #2:
 
-**Card** As a user, I want to be able to attack the same square multiple times, so I won't receive error messages constantly.  
+**Card**: As a user, I want to be able to attack the same square multiple times, so I won't receive error messages constantly.  
 
 **Conversation:** Attack the square which was attacked will result in a MISS.
 
