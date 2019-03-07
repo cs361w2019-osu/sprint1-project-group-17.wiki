@@ -11,3 +11,4 @@
 
 # Sprint 4
 * [User Stories](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Sprint-4:-User-Studies)
+* [UML Class Diagrams](https://github.com/cs361w2019-osu/sprint1-project-group-17/wiki/Sprint-4-:-UML-Class-Diagrams)
