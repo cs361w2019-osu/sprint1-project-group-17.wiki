@@ -18,3 +18,22 @@ Format:
 **Conversation:** Attack the square which was attacked will result in a MISS.
 
 **Confirmation:** JUnit test was done to make sure that attack the same square multiple times will return true instead of false.
+
+# Story #3:
+
+**Card**: As a user, I want to move my ship, so I can dodge the enemy's attack.
+
+**Conversation:** Allow players to move their ship twice after sinking two ships. Ships can't move out of bond, and ships can't overlap.  
+
+**Confirmation:** Use JUnit test to make sure player will not their ship out of bond, and ships will not overlap.
+
+# Story #4:
+
+**Card**: As a user, I want to a weapon which can hit both surface and underwater, so I can sink the submarine more efficiently. 
+
+**Conversation:** Add a new kind of special weapon: "the space laser". After player sink first ship. Their weapon upgrade to "the space laser". The space laser can hit both surface and underwater.
+
+**Confirmation:** Use JUnit test to make sure after the player sinks the first ship, their attack can hit both the surface and underwater.
+
+
+
