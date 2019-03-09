@@ -1,4 +1,5 @@
 Class Diagram (Before): UML Class diagram detailing the structure of your Battleship game at the end of Sprint 3. This should include any changes made in the implementation of the Feature Backlog described above.
+![UML Class Diagram (Before)](https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-17/master/images/UML%20Class%20Diagram%20(Before).png)
 
 Class Diagram (After): UML Class diagram detailing the structure of your Battleship game at the end of Sprint 4.
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/UML%20Class%20(after).png)
