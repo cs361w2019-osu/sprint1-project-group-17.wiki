@@ -5,11 +5,11 @@ Format:
 
 # Story #1:
 
-**Card**: As a user, I want to play with a submarine, to add more variety to the game.
+**Card**: As a user, I want to place a new type of ship called submarine, to add more variety to the game.
 
-**Conversation:** This submarine brings a new set of features to the game including filling up five blocks on the board.
+**Conversation:** This submarine brings a new set of features to the game including filling up five blocks on the board that are on multiple lines and the ability to be submerged or on the surface.
 
-**Confirmation:** JUnit test was done to make sure that the new ship is included in the game and is part of the set that must be placed before starting the game and destroyed to win/lose the game. 
+**Confirmation:** JUnit test were done to make sure that the new ship is included in the game and is part of the set that must be placed before starting the game and destroyed to win/lose the game. 
 
 # Story #2:
 
@@ -21,17 +21,17 @@ Format:
 
 # Story #3:
 
-**Card**: As a user, I want to move my ship, so I can dodge the enemy's attack.
+**Card**: As a user, I want to move my ship in direction I want, so I can dodge the enemy's attack.
 
-**Conversation:** Allow players to move their ship twice after sinking two ships. Ships can't move out of bond, and ships can't overlap.  
+**Conversation:** Allow players to move their ship twice after sinking two ships. Ships can't move out of bounds, and ships can't overlap. Users are able to move their ships using (N,S,E, W).  
 
-**Confirmation:** Use JUnit test to make sure player will not their ship out of bond, and ships will not overlap.
+**Confirmation:** Use JUnit test to make sure player will not move their ships out of bounds, and ships will not overlap. 
 
 # Story #4:
 
-**Card**: As a user, I want to a weapon which can hit both surface and underwater, so I can sink the submarine more efficiently. 
+**Card**: As a user, I want to add a new weapon (the space laser) which can hit both surface and underwater, so I can sink the submarine more efficiently. 
 
-**Conversation:** Add a new kind of special weapon: "the space laser". After player sink first ship. Their weapon upgrade to "the space laser". The space laser can hit both surface and underwater.
+**Conversation:** Add a new kind of special weapon: "the space laser". After player sinks first ship. Their weapon is upgraded to "the space laser". The space laser can hit both surface and underwater ships.
 
 **Confirmation:** Use JUnit test to make sure after the player sinks the first ship, their attack can hit both the surface and underwater.
 
