@@ -6,5 +6,7 @@ Class Diagram (After): UML Class diagram detailing the structure of your Battles
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/afterle.PNG)
 
 State Diagram (After): UML State diagram detailing each state that could possibly be reached in your Battleship game at the end of Sprint 4.
+![](https://github.com/cs361w2019-osu/sprint1-project-group-17/blob/master/images/State%20Diagram%20(after)%20-%20Carlos%20Lopez.png)
+
 
 Sequence Diagram (After): UML Sequence diagram illustrating the typical case in which a player interacts with your Battleship game at the end of Sprint 4.
