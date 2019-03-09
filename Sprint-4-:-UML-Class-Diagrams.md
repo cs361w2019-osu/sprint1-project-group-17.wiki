@@ -10,3 +10,4 @@ State Diagram (After): UML State diagram detailing each state that could possibl
 
 
 Sequence Diagram (After): UML Sequence diagram illustrating the typical case in which a player interacts with your Battleship game at the end of Sprint 4.
+![Sequence Diagram](https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-17/master/images/UML%20sequence%20diagram.png)
